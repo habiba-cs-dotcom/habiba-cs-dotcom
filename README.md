@@ -3,7 +3,7 @@
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mong_mong741) &nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Habiba_Dilawar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habiba-dilawar-butt-687147440) &nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Habiba_Dilawar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habiba-dilawar-butt-687147440) 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:f2024266015@umt.edu.pk) 
 
 # 💻 Tech Stack:
